@@ -76,7 +76,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
   <div class="nums">
     <div class="num"><b>3교시</b><span>업무 일정 → 교육 비서 → hwpx 문서</span></div>
     <div class="num"><b>11단계</b><span>단계마다 따라 하는 할 일 목록</span></div>
-    <div class="num"><b>48개</b><span>체크하며 따라 하는 실습 과제</span></div>
+    <div class="num"><b>49개</b><span>체크하며 따라 하는 실습 과제</span></div>
   </div>
   <div class="overview"><div class="ov" style="--c:#f4731c"><div class="ov-h"><span>1교시</span>업무 일정</div>
     <ol><li><a href="#s1"><b>1</b>출석·기분 체크</a></li><li><a href="#s2"><b>2</b>공문 → 드라이브 → 음성대화</a></li><li><a href="#s3"><b>3</b>함께 쓰는 달력</a></li><li><a href="#s4"><b>4</b>월간계획 도우미</a></li><li><a href="#s5"><b>5</b>연수 이수 확인 앱</a></li></ol></div><div class="ov" style="--c:#00a363"><div class="ov-h"><span>2교시</span>Gemini 노트북 교육 비서</div>
@@ -243,12 +243,15 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
     <div class="step-side"><span class="no">10</span><span class="tab">회의록</span></div>
     <div class="step-body">
       <h3>회의 녹음 → 구글 드라이브 → Gemini 스킬로 회의록(hwpx) 쓰기</h3>
-      <p class="goal">세 명이 모둠이 되어 3~5분 모의 회의를 녹음하고, 받아쓴 글로 회의록 hwpx를 만들어요.</p>
+      <p class="goal">세 명이 모둠이 되어 3~5분 모의 회의를 녹음하고, 녹음 파일(m4a)을 Gemini에 첨부해 받아쓴 뒤 회의록 hwpx를 만들어요.</p>
       <div class="inter"><span>⚡ 한 줄 남기기</span><span>⚡ 참여 벽</span></div>
-      <div class="links"><a href="https://clovanote.naver.com" target="_blank" rel="noopener">클로바노트 (휴대폰 앱·웹) ↗</a><a href="https://seobu-1202.web.app/tools/minutes.html" target="_blank" rel="noopener">회의록 전용 변환기 ↗</a><a href="https://seobu-1202.web.app/files/minutes-form.hwpx" target="_blank" rel="noopener">회의록 양식 (hwpx) ⬇</a><a href="https://seobu-1202.web.app/files/meeting-sample.txt" target="_blank" rel="noopener">가상 받아쓴 글 (txt) ⬇</a><a href="https://drive.google.com" target="_blank" rel="noopener">구글 드라이브 열기 ↗</a><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 열기 ↗</a></div>
-      <ol class="tasks"><li class=""><div><b>클로바노트</b>로 3~5분 회의를 녹음했어요 (참석자 수 3명으로)</div><small>네이버 로그인 → ＋ → 녹음. 끝나면 말한 사람별로 받아 적은 글이 나와요.</small></li><li class=""><div>받아쓴 글을 <b>내보내기(txt)</b> → 구글 드라이브 「회의록」 폴더에 올렸어요</div><small>휴대폰에서 잘 안 되면 PC에서 clovanote.naver.com을 열어 내려받아요. 녹음이 막히면 위 <b>가상 받아쓴 글</b>로 이어 가요. 녹음 파일보다 글(txt)이 Gemini에 더 잘 들어가요. (무료 계정은 오디오 10분 한도)</small></li><li class=""><div>Gemini <b>맞춤설정 → 스킬 → ＋ → 수동으로 만들기</b>: 이름 <code>meeting-minutes-hwpx</code>, 아래 <b>설명</b>·<b>지침</b>을 복사해 붙이고 <b>만들기</b></div><small>파일은 붙이지 않아요. 파이썬 파일을 붙이면 채팅에서 스킬 지침을 아예 못 읽어요(11/23 시험). 스킬은 18세 이상 개인 구글 계정에서 돼요.</small></li><li class=""><div>새 대화에서 <b>@meeting-minutes-hwpx</b> + <b>＋ → Drive에서 추가</b>로 받아쓴 글을 <b>첨부</b>하고 아래 요청을 보냈어요</div><small>「구글 드라이브에 있는 녹음 파일 정리해 줘」라고 말로만 부탁하면 안 될 수 있어요. 파일을 꼭 ＋로 첨부해요. 받아쓴 글 대신 녹음(m4a)을 첨부해도 되지만 무료 계정은 오디오 10분까지예요. Gemini와 드라이브는 같은 구글 계정으로 열고, 녹음 파일은 링크 공유를 켜지 않아요.</small></li><li class=""><div>Gemini 답의 JSON을 <b>회의록 전용 변환기</b> 3단계 칸에 붙여 → <b>검사 → hwpx 내려받기</b> → 한글로 열었어요</div><small>JSON이 깨졌다고 나오면 Gemini에게 「JSON 코드블록만 다시 써 줘」라고 해요.</small></li><li class=""><div>[확인 필요] 칸과 이름·날짜를 <b>사람이 고쳐</b> 마무리했어요</div></li><li class="opt"><div>(스킬 없이) <b>hwpx 양식 채우기</b>에 회의록 양식을 올리고, 요청문 + 받아쓴 글로 무료 Gemini·ChatGPT에서 만들어 봤어요</div><small>9단계와 같은 방법이에요. 회의 결과는 「제목+세부」 칸으로, 참석자는 여러 칸으로 들어가요.</small></li></ol>
+      <div class="links"><a href="https://drive.google.com" target="_blank" rel="noopener">구글 드라이브 열기 ↗</a><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 열기 ↗</a><a href="https://seobu-1202.web.app/tools/minutes.html" target="_blank" rel="noopener">회의록 전용 변환기 ↗</a><a href="https://seobu-1202.web.app/files/minutes-form.hwpx" target="_blank" rel="noopener">회의록 양식 (hwpx) ⬇</a><a href="https://seobu-1202.web.app/files/meeting-sample.txt" target="_blank" rel="noopener">가상 받아쓴 글 (txt, 예비) ⬇</a><a href="https://clovanote.naver.com" target="_blank" rel="noopener">클로바노트 (예비) ↗</a></div>
+      <ol class="tasks"><li class=""><div>휴대폰 <b>녹음 앱</b>(갤럭시 「음성 녹음」·아이폰 「음성 메모」)으로 3~5분 회의를 녹음했어요</div><small>시작할 때 한 사람씩 이름을 말하면 나중에 누가 말했는지 확인하기 쉬워요. 녹음 앱이 없거나 막히면 위 <b>가상 받아쓴 글</b>로 이어 가요.</small></li><li class=""><div>녹음 파일(m4a)을 <b>공유 → 드라이브</b>로 내 구글 드라이브 「회의록」 폴더에 올렸어요</div><small>Gemini와 <b>같은 구글 계정</b>의 드라이브에 올려요. 링크 공유는 켜지 않아요. 무료 계정은 오디오를 모두 합쳐 10분까지예요.</small></li><li class=""><div>Gemini 새 대화 → <b>＋ → Drive에서 추가</b>로 녹음 파일을 <b>첨부</b>하고 아래 <b>받아쓰기 요청</b>을 보냈어요</div><small>「구글 드라이브에 있는 녹음 파일 정리해 줘」라고 말로만 부탁하면 안 될 수 있어요. 꼭 ＋로 첨부해요. 받아쓴 글이 <b>녹음 끝까지</b> 나왔는지, 말한 사람이 섞이지 않았는지 봐요. 막히면 클로바노트로 받아쓴 글(txt)이나 가상 받아쓴 글을 첨부해요.</small></li><li class=""><div>Gemini <b>맞춤설정 → 스킬 → ＋ → 수동으로 만들기</b>: 이름 <code>meeting-minutes-hwpx</code>, 아래 <b>설명</b>·<b>지침</b>을 복사해 붙이고 <b>만들기</b></div><small>파일은 붙이지 않아요. 파이썬 파일을 붙이면 채팅에서 스킬 지침을 아예 못 읽어요(11/23 시험). 스킬은 18세 이상 개인 구글 계정에서 돼요.</small></li><li class=""><div><b>같은 대화</b>에서 <b>@meeting-minutes-hwpx</b> + 아래 <b>회의록 요청</b>을 보냈어요</div><small>같은 대화에서 스킬이 안 불리면 새 대화에서 @meeting-minutes-hwpx + 받아쓴 글을 복사해 붙이고 보내요.</small></li><li class=""><div>Gemini 답의 JSON을 <b>회의록 전용 변환기</b> 3단계 칸에 붙여 → <b>검사 → hwpx 내려받기</b> → 한글로 열었어요</div><small>JSON이 깨졌다고 나오면 Gemini에게 「JSON 코드블록만 다시 써 줘」라고 해요.</small></li><li class=""><div>[확인 필요] 칸과 이름·날짜를 <b>사람이 고쳐</b> 마무리했어요</div></li><li class="opt"><div>(스킬 없이) <b>hwpx 양식 채우기</b>에 회의록 양식을 올리고, 요청문 + 받아쓴 글로 무료 Gemini·ChatGPT에서 만들어 봤어요</div><small>9단계와 같은 방법이에요. 회의 결과는 「제목+세부」 칸으로, 참석자는 여러 칸으로 들어가요.</small></li></ol>
       
-      <details class="more"><summary>📋 스킬 설명 (복사해서 붙이기)</summary><pre>학교 회의록을 한글(hwpx) 회의록 양식으로 작성할 때 사용합니다. 회의 녹음을 받아쓴 글(클로바노트 등)이나 회의 메모를 주면 양식에 넣을 변경 목록(JSON)을 쓰고, 코드를 실행할 수 있으면 hwpx 파일까지 만들어 줍니다. &quot;회의록 써 줘&quot;, &quot;이 녹음 내용으로 회의록 만들어 줘&quot; 같은 요청에 씁니다.</pre></details><details class="more"><summary>📋 스킬 지침 (복사해서 붙이기)</summary><pre># 「회의록 양식」 회의록 작성 스킬
+      <details class="more"><summary>📋 받아쓰기 요청 (녹음 파일과 함께 보내기)</summary><pre>첨부한 회의 녹음을 처음부터 끝까지 들은 그대로 받아써 줘.
+- 말한 사람이 바뀔 때마다 줄을 바꾸고 [분:초] 참석자 1, 참석자 2처럼 번호로 써 줘. 이름은 짐작해서 붙이지 마.
+- 요약하거나 빼지 말고, 잘 안 들린 곳은 [안 들림]이라고 써 줘.
+- 맨 끝에 녹음 길이와 마지막 발언을 한 줄로 써 줘.</pre></details><details class="more"><summary>📋 스킬 설명 (복사해서 붙이기)</summary><pre>학교 회의록을 한글(hwpx) 회의록 양식으로 작성할 때 사용합니다. 회의 녹음을 받아쓴 글(클로바노트 등)이나 회의 메모를 주면 양식에 넣을 변경 목록(JSON)을 쓰고, 코드를 실행할 수 있으면 hwpx 파일까지 만들어 줍니다. &quot;회의록 써 줘&quot;, &quot;이 녹음 내용으로 회의록 만들어 줘&quot; 같은 요청에 씁니다.</pre></details><details class="more"><summary>📋 스킬 지침 (복사해서 붙이기)</summary><pre># 「회의록 양식」 회의록 작성 스킬
 
 이 스킬은 한글(hwpx) 양식 「회의록 양식.hwpx」에 들어갈 내용을 JSON(변경 목록)으로 쓰고, 코드를 실행할 수 있으면 그 JSON을 양식에 적용한 hwpx 파일까지 만들어 준다. 코드를 실행할 수 없으면 JSON만 주고, 선생님이 'hwpx 전용 변환기'에 붙여넣어 파일을 만들게 안내한다. 코드 실행이 안 되는데 된다고 하거나, 스크립트를 대신 주지 않는다.
 
@@ -340,7 +343,7 @@ P022 | 표1 6행1열(병합 1×7) | A16 | [C6]&quot;&quot;
 P023 | 표1 6행1열(병합 1×7) | A16 | [C6]&quot;2. &quot;
 P024 | 표1 6행1열(병합 1×7) | A16 | [C6]&quot;  - &quot;
 P025 | 표1 6행1열(병합 1×7) | A16 | [C6]&quot;&quot;
-P026 | 표1 6행1열(병합 1×7) | A16 | [C6]&quot;&quot;</pre></details><details class="more"><summary>📋 회의록 요청 (스킬과 함께 보내기)</summary><pre>회의 녹음 내용을 받아쓴 파일을 첨부했어. 이 내용으로 회의록을 써 줘.
+P026 | 표1 6행1열(병합 1×7) | A16 | [C6]&quot;&quot;</pre></details><details class="more"><summary>📋 회의록 요청 (스킬과 함께 보내기)</summary><pre>위에서 받아쓴 글(또는 첨부한 받아쓴 글)로 회의록을 써 줘.
 - 일시 · 장소 · 참석자 · 안건
 - 논의 내용: 안건마다 발언자별 요지(2~3줄)
 - 결정 사항, 할 일(담당 · 기한)
