@@ -81,7 +81,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
   <div class="overview"><div class="ov" style="--c:#f4731c"><div class="ov-h"><span>1교시</span>업무 일정</div>
     <ol><li><a href="#s1"><b>1</b>출석·기분 체크</a></li><li><a href="#s2"><b>2</b>공문 → 드라이브 → 음성대화</a></li><li><a href="#s3"><b>3</b>함께 쓰는 달력</a></li><li><a href="#s4"><b>4</b>월간계획 도우미</a></li><li><a href="#s5"><b>5</b>연수 이수 확인 앱</a></li></ol></div><div class="ov" style="--c:#00a363"><div class="ov-h"><span>2교시</span>Gemini 노트북 교육 비서</div>
     <ol><li><a href="#s6"><b>6</b>공문 소스 정리</a></li><li><a href="#s7"><b>7</b>Gemini 노트북 비서</a></li><li><a href="#s8"><b>8</b>노트북으로 평가 돕기</a></li></ol></div><div class="ov" style="--c:#1a64b7"><div class="ov-h"><span>3교시</span>한글(hwpx) 문서와 회의록</div>
-    <ol><li><a href="#s9"><b>9</b>양식 채우기 → hwpx</a></li><li><a href="#s10"><b>10</b>녹음 → 회의록 hwpx</a></li><li><a href="#s11"><b>11</b>마무리</a></li></ol></div></div>
+    <ol><li><a href="#s9"><b>9</b>스킬로 양식 채우기 → hwpx</a></li><li><a href="#s10"><b>10</b>녹음 → 회의록 hwpx</a></li><li><a href="#s11"><b>11</b>마무리</a></li></ol></div></div>
   
   <section class="part" style="--c:#f4731c">
     <h2><span>1교시</span>업무 일정</h2>
@@ -229,14 +229,58 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
   <article class="step" id="s9" style="--c:#1a64b7">
     <div class="step-side"><span class="no">9</span><span class="tab">HWPX 문서</span></div>
     <div class="step-body">
-      <h3>무료 Gemini·ChatGPT로 한글(hwpx) 양식 그대로 채우기</h3>
-      <p class="goal">「hwpx 양식 채우기」가 양식에서 채울 칸을 찾아 칸 이름 JSON과 요청문을 만들어 줘요. AI는 칸 값만 채우고, 붙여 넣으면 원래 양식 그대로 hwpx가 나와요. 무료 계정으로 돼요.</p>
+      <h3>Gemini 스킬로 한글(hwpx) 양식 그대로 채우기</h3>
+      <p class="goal">양식의 칸을 담은 스킬을 한 번 등록해 두면, Gemini에서 스킬을 불러 내용만 말하면 돼요. 받은 JSON을 「hwpx 만들기」 페이지에 붙이면 원래 양식 그대로 한글 파일이 나와요.</p>
       
-      <div class="links"><a href="https://seobu-1202.web.app/tools/fill.html" target="_blank" rel="noopener">hwpx 양식 채우기 열기 ↗</a><a href="https://seobu-1202.web.app/files/hwpx-fill.html" target="_blank" rel="noopener">hwpx 양식 채우기 내려받기 (html) ⬇</a><a href="https://seobu-1202.web.app/files/newsletter-form.hwpx" target="_blank" rel="noopener">연습용 가정통신문 양식 (hwpx) ⬇</a><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 열기 ↗</a></div>
-      <ol class="tasks"><li class=""><div><b>1단계</b>에 가정통신문 양식(hwpx)을 올렸어요 — 우리 학교 양식이나 위 연습용 양식</div><small>hwp 양식은 2교시 AI소스변환기나 한글 [다른 이름으로 저장]으로 HWPX로 바꿔요. 암호가 걸린 문서는 암호를 먼저 풀어요.</small></li><li class=""><div><b>2단계</b> 칸 목록을 보고, 칸 이름을 알아보기 쉽게 고치거나 쓰지 않을 칸의 체크를 껐어요</div><small>예전 신청 QR은 「항목」 칸의 <b>들어 있는 그림 지우기</b>를 체크하면 빠져요. 발송 날짜도 꼭 확인해요.</small></li><li class=""><div><b>3단계</b>에 바꿀 내용을 적고 <b>요청문 복사</b> → Gemini(또는 ChatGPT)에 붙이고, 계획서 같은 자료(PDF)를 함께 올려 보냈어요</div><small>hwpx 파일은 AI에 올리지 않아요. 요청문 안에 양식 JSON이 들어 있어요.</small></li><li class=""><div>AI 답을 <b>4단계</b>에 통째로 붙여 넣고 <b>답 확인 → hwpx 내려받기</b> → 한글로 열었어요</div><small>답이 중간에 끊기면 AI에게 「이어서 나머지 칸만 JSON으로」라고 해서 받은 답을 아래에 이어 붙이면 합쳐져요.</small></li><li class="opt"><div>(다 했으면) <b>5단계 전용 페이지 저장</b>으로 우리 학교 양식 전용 html을 만들어 봤어요</div><small>양식과 칸 설정이 들어 있어서 다음부터는 3단계부터 바로 해요. 동료에게 파일로 나눠 줄 수 있어요.</small></li></ol>
+      <div class="links"><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 열기 ↗</a><a href="https://seobu-1202.web.app/tools/news.html" target="_blank" rel="noopener">가정통신문 hwpx 만들기 ↗</a><a href="https://seobu-1202.web.app/files/newsletter-form.hwpx" target="_blank" rel="noopener">연습용 가정통신문 양식 (hwpx) ⬇</a><a href="https://seobu-1202.web.app/tools/fill.html" target="_blank" rel="noopener">우리 학교 양식으로 스킬 만들기 (hwpx 양식 채우기) ↗</a><a href="https://seobu-1202.web.app/files/hwpx-fill.html" target="_blank" rel="noopener">hwpx 양식 채우기 내려받기 (html) ⬇</a></div>
+      <ol class="tasks"><li class=""><div>Gemini <b>맞춤설정 → 스킬 → ＋ → 수동으로 만들기</b>: 이름 <code>school-newsletter-json</code>, 아래 <b>설명</b>·<b>지침</b>을 복사해 붙이고 <b>만들기</b></div><small>파일은 붙이지 않아요. 지침 안에 양식의 칸이 들어 있어요. 스킬 메뉴가 없으면 새 대화에 <b>지침 전체</b>를 붙이고 이어서 요청해도 돼요.</small></li><li class=""><div>새 대화에서 <b>@school-newsletter-json</b> + 아래 <b>요청 예시</b>를 보냈어요</div><small>계획서·공문 PDF가 있으면 ＋로 첨부하고 「첨부한 계획으로 가정통신문 써 줘」라고 해요.</small></li><li class=""><div>Gemini 답에서 <b>날짜·시각·금액</b>과 맨 끝 <b>「확인 필요」</b>를 읽어 봤어요</div><small>고칠 것은 같은 대화에서 말로 부탁해요. 고친 JSON을 처음부터 끝까지 다시 받아요.</small></li><li class=""><div>답을 <b>통째로 복사</b> → <b>가정통신문 hwpx 만들기</b>에 붙이고 <b>답 확인 → hwpx 내려받기</b> → 한글로 열었어요</div><small>예전 신청 QR 그림은 저절로 빠져요. JSON이 안 읽히면 Gemini에게 「JSON 코드블록을 처음부터 끝까지 다시 써 줘」라고 해요.</small></li><li class="opt"><div>(원하면) <b>우리 학교 양식으로 스킬 만들기</b>: 양식(hwpx)을 올리고 맨 아래 <b>6번</b>에서 스킬 설명·지침과 <b>hwpx 만들기 페이지</b>를 받았어요</div><small>회의록·계획서·신청서도 같은 방법이에요. hwp 양식은 AI소스변환기로 HWPX로 바꿔요. 칸 이름을 고치면 지침과 페이지를 둘 다 다시 받아요.</small></li></ol>
       
-      <details class="more"><summary>📋 요청 예시 (3단계 칸에 붙이기, 가상)</summary><pre>겨울방학 방과후학교 안내 가정통신문으로 바꿔 줘. 기간은 2027. 1. 5.(화)~1. 22.(금), 강좌는 수학 탐구·영어 회화·코딩 기초 3개(평일 9:00~11:30, 수강료 없음, 교재비 1만 원), 신청은 12. 15.(화)까지 담임 선생님께. 문의는 교무실. 발송 날짜는 2026. 12. 4.</pre></details>
-      <div class="note">💡 html을 내려받아 두면 인터넷이 없어도 내 컴퓨터에서 열려요. 양식 파일은 밖으로 나가지 않아요.<br>💡 「확인 필요」에 나온 것과 날짜·시각·금액은 꼭 사람이 다시 확인해요.<br>📝 글자 서식까지 AI가 고르게 하려면 <a href="https://seobu-1202.web.app/tools/hwpx.html" target="_blank">hwpx 서식세트 변환기</a>도 있어요.</div>
+      <details class="more"><summary>📋 스킬 설명 (복사해서 붙이기)</summary><pre>「가정통신문」 한글(hwpx) 양식에 들어갈 내용을 JSON으로 씁니다. 사용자가 계획서·공문·메모를 주거나 내용을 말하며 &quot;가정통신문 써 줘&quot;, &quot;가정통신문 만들어 줘&quot;라고 할 때 사용합니다. hwpx 파일을 직접 만들지 않고, 'hwpx 만들기 페이지'에 붙여 넣을 JSON 코드블록 하나만 답합니다.</pre></details><details class="more"><summary>📋 스킬 지침 (복사해서 붙이기)</summary><pre># 「가정통신문」 양식 채우기
+
+사용자가 준 자료(첨부 파일, 대화에 쓴 글)를 읽고, 아래 「양식 JSON」의 값을 채워 JSON으로만 답한다. 한글(hwpx) 파일이나 코드, 캔버스 문서는 만들지 않는다. 사용자는 이 JSON을 'hwpx 만들기 페이지'에 붙여 넣어 한글 파일로 바꾼다.
+
+## 규칙
+1. 「양식 JSON」의 칸 이름(콜론 왼쪽)은 한 글자도 바꾸지 않는다. 칸을 새로 만들거나 빼지 않는다. 값만 바꾼다.
+2. 양식 JSON에 들어 있는 값은 예전 문서의 내용이다. 자료와 요청에 맞게 새 내용으로 바꾸고, 예전 문서의 행사·날짜·장소·신청 방법을 남기지 않는다. 학교 이름·주소·발신 명의처럼 늘 같은 내용은 그대로 둔다.
+3. 값이 목록인 칸은 [ ] 안에 한 줄씩 쓴다. 줄 앞의 번호나 기호(1., ①, ·, - 등)는 자동으로 붙으니 쓰지 않는다.
+4. 자료에 없는 날짜·숫자·이름·장소·연락처·신청 방법·학년도는 지어내지 않는다. 예전 문서의 값을 보고 그럴듯하게 채우지도 않는다. 자료에 없으면 한 칸짜리 값은 빈 글자(&quot;&quot;)로, 목록 칸은 그 줄을 빼고, 무엇이 없는지 &quot;확인 필요&quot;에 하나씩 적는다. 발송 날짜처럼 문서에 꼭 있어야 하는 날짜도 사용자가 알려 주지 않았으면 빈 글자로 둔다.
+5. 요일은 자료에 있는 대로 쓰고, 자료에 없으면 쓰지 않는다(요일이 맞는지는 hwpx 만들기 페이지가 검사한다).
+6. 문장은 양식의 말투에 맞춰 간결하게 쓴다. 굵게·기울임 같은 마크다운 기호(**, #)는 값에 쓰지 않는다.
+7. 답은 ```json 코드블록 하나로만 한다. 앞뒤 설명을 쓰지 않는다. 사용자가 고쳐 달라고 하면 고친 JSON을 처음부터 끝까지 다시 쓴다.
+
+## 칸 설명
+- &quot;학교 이름과 홈페이지&quot;: 표 칸의 글.
+- &quot;발송 날짜(위)&quot;: 표 칸의 글. 지금 약 10자.
+- &quot;제목&quot;: 글상자의 글. 여러 문단이면 \n으로 나눕니다. 지금 약 26자.
+- &quot;인사말&quot;: 본문의 글. 여러 문단이면 \n으로 나눕니다. 지금 약 303자.
+- &quot;안내 항목&quot;: 목록(지금 8줄). 한 항목을 한 줄씩 쓰고, 줄 수는 내용에 맞게 늘리거나 줄여도 됩니다. 각 줄은 &quot;항목 이름: 내용&quot; 모양으로 씁니다(항목 이름은 굵게 나옵니다). 줄 앞의 &quot;1.&quot; 같은 번호·기호는 자동으로 붙으니 쓰지 않습니다.
+- &quot;발송 날짜(아래)&quot;: 본문의 글. 여러 문단이면 \n으로 나눕니다. 지금 약 12자.
+- &quot;발신 명의&quot;: 본문의 글. 여러 문단이면 \n으로 나눕니다.
+- &quot;확인 필요&quot;: 사람이 확인해야 할 것을 목록으로. 없으면 [].
+
+## 양식 JSON
+```json
+{
+  &quot;학교 이름과 홈페이지&quot;: &quot;OO중학교(홈페이지 http://oo.icems.kr)&quot;,
+  &quot;발송 날짜(위)&quot;: &quot;2026.11.2.&quot;,
+  &quot;제목&quot;: &quot;2026 디지털 새싹 캠프 신청 안내 가정통신문&quot;,
+  &quot;인사말&quot;: &quot;안녕하십니까. 깊어 가는 가을, 학부모님 가정에 건강과 행복이 가득하시기를 기원합니다. 본교에서는 우리 학생들이 디지털 시대의 핵심 역량을 키우고 창의적인 인재로 성장할 수 있도록 디지털 새싹 캠프를 운영합니다. 이번 캠프에서는 학교생활 속 반복되는 일을 AI 에이전트로 자동화하는 프로젝트를 팀별로 수행하며, 참가비는 무료입니다. 8차시를 모두 들어야 수료할 수 있으니 3일 모두 참석할 수 있는 학생은 보호자와 상의한 뒤 신청해 주시기 바랍니다. 학생들이 새로운 꿈과 재능을 발견할 수 있도록 학부모님들의 따뜻한 관심과 격려 부탁드립니다.&quot;,
+  &quot;안내 항목&quot;: [
+    &quot;프로그램명: 디지털 새싹 캠프 - \&quot;AI 플레이그라운드: n8n 에이전트 메이커\&quot;&quot;,
+    &quot;운영 일시: 2026년 12월 3일(목) 방과 후 3차시(15:30~17:45), \n12월 4일(금) 방과 후 2차시(15:30~17:00), \n12월 5일(토) 오전 3차시(10:00~12:15) (총 8차시 운영)&quot;,
+    &quot;운영 장소: OO중학교 3층 다목적실&quot;,
+    &quot;운영 대상: OO중학교 1, 2, 3학년 재학생 중 희망자&quot;,
+    &quot;모집 인원: 선착순 20명 (대기 5명)&quot;,
+    &quot;주관/주최: 교육부, 17개 시도교육청, 한국과학창의재단 / 제주대학교 산학협력단&quot;,
+    &quot;신청 방법: 온라인 선착순 접수 (URL: han.gl/OOOO)&quot;,
+    &quot;문의: 2층 교무실 담당 교사, 032-000-0000&quot;
+  ],
+  &quot;발송 날짜(아래)&quot;: &quot;2026년 11월 2일&quot;,
+  &quot;발신 명의&quot;: &quot;OO중학교장&quot;,
+  &quot;확인 필요&quot;: []
+}
+```</pre></details><details class="more"><summary>📋 요청 예시 (스킬과 함께 보내기, 가상)</summary><pre>겨울방학 방과후학교 안내 가정통신문으로 바꿔 줘. 기간은 2027. 1. 5.(화)~1. 22.(금), 강좌는 수학 탐구·영어 회화·코딩 기초 3개(평일 9:00~11:30, 수강료 없음, 교재비 1만 원), 신청은 12. 15.(화)까지 담임 선생님께. 문의는 교무실. 발송 날짜는 2026. 12. 4.</pre></details>
+      <div class="note">💡 스킬은 글(JSON)만 쓰고, 한글 파일은 「hwpx 만들기」 페이지가 만들어요. 페이지는 내 컴퓨터 안에서만 움직이고 양식은 밖으로 나가지 않아요.<br>💡 ChatGPT를 쓰려면 새 대화에 <b>지침 전체</b>를 붙이고 이어서 요청해요.<br>📝 글자 서식까지 AI가 고르게 하려면 <a href="https://seobu-1202.web.app/tools/hwpx.html" target="_blank">hwpx 서식세트 변환기</a>도 있어요.</div>
     </div>
   </article>
   <article class="step" id="s10" style="--c:#1a64b7">
@@ -246,7 +290,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       <p class="goal">세 명이 모둠이 되어 3~5분 모의 회의를 녹음하고, 녹음 파일(m4a)을 Gemini에 첨부해 받아쓴 뒤 회의록 hwpx를 만들어요.</p>
       <div class="inter"><span>⚡ 한 줄 남기기</span><span>⚡ 참여 벽</span></div>
       <div class="links"><a href="https://drive.google.com" target="_blank" rel="noopener">구글 드라이브 열기 ↗</a><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 열기 ↗</a><a href="https://seobu-1202.web.app/tools/minutes.html" target="_blank" rel="noopener">회의록 전용 변환기 ↗</a><a href="https://seobu-1202.web.app/files/minutes-form.hwpx" target="_blank" rel="noopener">회의록 양식 (hwpx) ⬇</a><a href="https://seobu-1202.web.app/files/meeting-sample.txt" target="_blank" rel="noopener">가상 받아쓴 글 (txt, 예비) ⬇</a><a href="https://clovanote.naver.com" target="_blank" rel="noopener">클로바노트 (예비) ↗</a></div>
-      <ol class="tasks"><li class=""><div>휴대폰 <b>녹음 앱</b>(갤럭시 「음성 녹음」·아이폰 「음성 메모」)으로 3~5분 회의를 녹음했어요</div><small>시작할 때 한 사람씩 이름을 말하면 나중에 누가 말했는지 확인하기 쉬워요. 녹음 앱이 없거나 막히면 위 <b>가상 받아쓴 글</b>로 이어 가요.</small></li><li class=""><div>녹음 파일(m4a)을 <b>공유 → 드라이브</b>로 내 구글 드라이브 「회의록」 폴더에 올렸어요</div><small>Gemini와 <b>같은 구글 계정</b>의 드라이브에 올려요. 링크 공유는 켜지 않아요. 무료 계정은 오디오를 모두 합쳐 10분까지예요.</small></li><li class=""><div>Gemini 새 대화 → <b>＋ → Drive에서 추가</b>로 녹음 파일을 <b>첨부</b>하고 아래 <b>받아쓰기 요청</b>을 보냈어요</div><small>「구글 드라이브에 있는 녹음 파일 정리해 줘」라고 말로만 부탁하면 안 될 수 있어요. 꼭 ＋로 첨부해요. 받아쓴 글이 <b>녹음 끝까지</b> 나왔는지, 말한 사람이 섞이지 않았는지 봐요. 막히면 클로바노트로 받아쓴 글(txt)이나 가상 받아쓴 글을 첨부해요.</small></li><li class=""><div>Gemini <b>맞춤설정 → 스킬 → ＋ → 수동으로 만들기</b>: 이름 <code>meeting-minutes-hwpx</code>, 아래 <b>설명</b>·<b>지침</b>을 복사해 붙이고 <b>만들기</b></div><small>파일은 붙이지 않아요. 파이썬 파일을 붙이면 채팅에서 스킬 지침을 아예 못 읽어요(11/23 시험). 스킬은 18세 이상 개인 구글 계정에서 돼요.</small></li><li class=""><div><b>같은 대화</b>에서 <b>@meeting-minutes-hwpx</b> + 아래 <b>회의록 요청</b>을 보냈어요</div><small>같은 대화에서 스킬이 안 불리면 새 대화에서 @meeting-minutes-hwpx + 받아쓴 글을 복사해 붙이고 보내요.</small></li><li class=""><div>Gemini 답의 JSON을 <b>회의록 전용 변환기</b> 3단계 칸에 붙여 → <b>검사 → hwpx 내려받기</b> → 한글로 열었어요</div><small>JSON이 깨졌다고 나오면 Gemini에게 「JSON 코드블록만 다시 써 줘」라고 해요.</small></li><li class=""><div>[확인 필요] 칸과 이름·날짜를 <b>사람이 고쳐</b> 마무리했어요</div></li><li class="opt"><div>(스킬 없이) <b>hwpx 양식 채우기</b>에 회의록 양식을 올리고, 요청문 + 받아쓴 글로 무료 Gemini·ChatGPT에서 만들어 봤어요</div><small>9단계와 같은 방법이에요. 회의 결과는 「제목+세부」 칸으로, 참석자는 여러 칸으로 들어가요.</small></li></ol>
+      <ol class="tasks"><li class=""><div>휴대폰 <b>녹음 앱</b>(갤럭시 「음성 녹음」·아이폰 「음성 메모」)으로 3~5분 회의를 녹음했어요</div><small>시작할 때 한 사람씩 이름을 말하면 나중에 누가 말했는지 확인하기 쉬워요. 녹음 앱이 없거나 막히면 위 <b>가상 받아쓴 글</b>로 이어 가요.</small></li><li class=""><div>녹음 파일(m4a)을 <b>공유 → 드라이브</b>로 내 구글 드라이브 「회의록」 폴더에 올렸어요</div><small>Gemini와 <b>같은 구글 계정</b>의 드라이브에 올려요. 링크 공유는 켜지 않아요. 무료 계정은 오디오를 모두 합쳐 10분까지예요.</small></li><li class=""><div>Gemini 새 대화 → <b>＋ → Drive에서 추가</b>로 녹음 파일을 <b>첨부</b>하고 아래 <b>받아쓰기 요청</b>을 보냈어요</div><small>「구글 드라이브에 있는 녹음 파일 정리해 줘」라고 말로만 부탁하면 안 될 수 있어요. 꼭 ＋로 첨부해요. 받아쓴 글이 <b>녹음 끝까지</b> 나왔는지, 말한 사람이 섞이지 않았는지 봐요. 막히면 클로바노트로 받아쓴 글(txt)이나 가상 받아쓴 글을 첨부해요.</small></li><li class=""><div>Gemini <b>맞춤설정 → 스킬 → ＋ → 수동으로 만들기</b>: 이름 <code>meeting-minutes-hwpx</code>, 아래 <b>설명</b>·<b>지침</b>을 복사해 붙이고 <b>만들기</b></div><small>파일은 붙이지 않아요. 파이썬 파일을 붙이면 채팅에서 스킬 지침을 아예 못 읽어요(11/23 시험). 스킬은 18세 이상 개인 구글 계정에서 돼요.</small></li><li class=""><div><b>같은 대화</b>에서 <b>@meeting-minutes-hwpx</b> + 아래 <b>회의록 요청</b>을 보냈어요</div><small>같은 대화에서 스킬이 안 불리면 새 대화에서 @meeting-minutes-hwpx + 받아쓴 글을 복사해 붙이고 보내요.</small></li><li class=""><div>Gemini 답의 JSON을 <b>회의록 전용 변환기</b> 3단계 칸에 붙여 → <b>검사 → hwpx 내려받기</b> → 한글로 열었어요</div><small>JSON이 깨졌다고 나오면 Gemini에게 「JSON 코드블록만 다시 써 줘」라고 해요.</small></li><li class=""><div>[확인 필요] 칸과 이름·날짜를 <b>사람이 고쳐</b> 마무리했어요</div></li><li class="opt"><div>(스킬 없이) <a href="https://seobu-1202.web.app/tools/fill.html" target="_blank">hwpx 양식 채우기</a>에 회의록 양식을 올리고, 3번 요청문 + 받아쓴 글로 무료 Gemini·ChatGPT에서 만들어 봤어요</div><small>회의 결과는 「제목+세부」 칸으로, 참석자는 여러 칸으로 들어가요.</small></li></ol>
       
       <details class="more"><summary>📋 받아쓰기 요청 (녹음 파일과 함께 보내기)</summary><pre>첨부한 회의 녹음을 처음부터 끝까지 들은 그대로 받아써 줘.
 - 말한 사람이 바뀔 때마다 줄을 바꾸고 [분:초] 참석자 1, 참석자 2처럼 번호로 써 줘. 이름은 짐작해서 붙이지 마.
